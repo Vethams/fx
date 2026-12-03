@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d10">
+  <meta name="description" content="FX Syndicate — structured trading education and recorded lessons.">
+  <title>FX Syndicate | Student Academy</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#dashboard" aria-label="FX Syndicate Academy, back to dashboard">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M6 29 15 19l6 5 13-15M25 9h9v9" fill="none" stroke="currentColor" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span class="brand-text"><strong>FX <b>SYNDICATE</b></strong><small>TRADING ACADEMY</small></span>
+      </a>
+      <nav class="top-nav" aria-label="Main">
+        <a href="#dashboard">Dashboard</a>
+        <a href="#curriculum">Curriculum</a>
+        <a href="#resources">Resources</a>
+      </nav>
+      <div class="top-right"><span class="live-dot" aria-hidden="true"></span><span>STUDENT PORTAL</span></div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="welcome-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true"></span>WELCOME TO THE ACADEMY</p>
+        <h1 id="welcome-title">Learn the market.<br><em>Master your process.</em></h1>
+        <p class="lead">A structured learning space for FX Syndicate students. Watch recorded classes, follow the curriculum, and track your progress one lesson at a time.</p>
+        <a class="ghost-btn" href="#curriculum">Browse the curriculum <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="chart-card">
+          <div class="chart-head"><span>MARKET STRUCTURE</span><span class="chart-period">EDUCATION SERIES</span></div>
+          <div class="chart-stat"><strong>Build your edge</strong><span>One lesson at a time</span></div>
+          <svg class="chart-svg" viewBox="0 0 440 160" preserveAspectRatio="none" focusable="false">
+            <defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#c9a96e" stop-opacity=".22"/><stop offset="1" stop-color="#c9a96e" stop-opacity="0"/></linearGradient></defs>
+            <path d="M0 40H440M0 80H440M0 120H440" stroke="#ffffff" stroke-opacity=".07" stroke-dasharray="4 6"/>
+            <path d="M0 148 C25 138 34 120 56 127 S90 105 110 115 S145 82 164 96 S194 70 216 83 S250 53 272 69 S302 48 326 58 S356 30 377 44 S410 20 440 25 L440 160H0Z" fill="url(#fill)"/>
+            <path d="M0 148 C25 138 34 120 56 127 S90 105 110 115 S145 82 164 96 S194 70 216 83 S250 53 272 69 S302 48 326 58 S356 30 377 44 S410 20 440 25" fill="none" stroke="#d5b779" stroke-width="2.5" stroke-linecap="round"/>
+          </svg>
+          <div class="chart-foot"><span><i></i> LEARN · PRACTICE · REVIEW</span><span>FXS / ACADEMY</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard" id="dashboard" aria-labelledby="dashboard-title">
+      <h2 id="dashboard-title" class="visually-hidden">Your learning dashboard</h2>
+
+      <div class="stats-grid">
+        <article class="stat-card"><span class="stat-label">MODULES</span><strong id="stat-modules">—</strong><small>Course modules</small></article>
+        <article class="stat-card"><span class="stat-label">LESSONS</span><strong id="stat-lessons">—</strong><small>Total lessons</small></article>
+        <article class="stat-card"><span class="stat-label">RECORDED</span><strong id="stat-recorded">—</strong><small>Lessons with a recording</small></article>
+        <article class="stat-card"><span class="stat-label">COMPLETED</span><strong id="stat-completed">0</strong><small>Recorded lessons finished</small></article>
+      </div>
+
+      <div class="dashboard-grid">
+        <article class="continue-card" aria-labelledby="continue-heading">
+          <p class="card-kicker" id="continue-heading">CONTINUE LEARNING</p>
+          <h3 id="continue-title">Loading your course…</h3>
+          <p class="card-meta" id="continue-meta"></p>
+          <p class="card-status" id="continue-status"></p>
+          <button id="continue-btn" class="primary-btn" type="button" disabled>
+            <span id="continue-label">Start learning</span> <span aria-hidden="true">→</span>
+          </button>
+        </article>
+
+        <article class="progress-card" aria-labelledby="progress-heading">
+          <div class="progress-head">
+            <p class="card-kicker" id="progress-heading">YOUR PROGRESS</p>
+            <strong id="progress-percent">0%</strong>
+          </div>
+          <div class="progress-track" id="progress-track" role="progressbar" aria-label="Course completion" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <span id="progress-bar"></span>
+          </div>
+          <p class="card-meta"><span id="progress-fraction">0 of 0 recorded lessons</span> · <span id="progress-caption">Ready when you are</span></p>
+          <p class="privacy-note">Progress is saved in this browser only. It does not sync between devices or students.</p>
+          <div class="notice" id="storage-notice" role="status" hidden>Progress cannot be saved in this browser (storage is disabled or full). Completed lessons will reset when you leave this page.</div>
+          <button id="reset-btn" class="text-btn" type="button">Reset progress</button>
+          <div class="reset-confirm" id="reset-confirm" hidden>
+            <p>Reset all completed lessons on this device?</p>
+            <div class="reset-actions">
+              <button id="reset-yes" class="danger-btn" type="button">Yes, reset</button>
+              <button id="reset-no" class="ghost-btn" type="button">Cancel</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="course-layout" id="curriculum" aria-labelledby="curriculum-title">
+      <div class="lesson-column">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span aria-hidden="true"></span>THE LEARNING PATH</p>
+            <h2 id="curriculum-title">Course curriculum</h2>
+            <p class="muted">Open a module, then choose a lesson to start.</p>
+          </div>
+          <div class="search-wrap">
+            <label class="search-box">
+              <span aria-hidden="true">⌕</span>
+              <input id="lesson-search" type="search" placeholder="Search lessons…" aria-label="Search lessons by title, description or module" autocomplete="off">
+            </label>
+            <button id="search-clear" class="icon-btn" type="button" aria-label="Clear search" hidden>×</button>
+          </div>
+        </div>
+        <div id="module-list" class="module-list"></div>
+      </div>
+
+      <aside class="player-column" id="player" aria-label="Lesson player">
+        <div class="player-sticky">
+          <p class="player-label"><span class="play-pulse" aria-hidden="true"></span> NOW LEARNING</p>
+          <div class="video-frame" id="video-frame"></div>
+
+          <div class="now-playing">
+            <p class="lesson-kicker" id="selected-module">FX SYNDICATE COURSE</p>
+            <div class="title-row">
+              <h3 id="selected-title" tabindex="-1">Select a lesson</h3>
+              <span id="selected-status" class="status-badge" hidden></span>
+            </div>
+            <p class="muted small" id="selected-duration" hidden></p>
+            <p class="lesson-desc" id="selected-description">Choose a lesson from the curriculum to begin.</p>
+            <div id="lesson-extras" class="lesson-extras" hidden></div>
+          </div>
+
+          <div id="video-choice-wrap" class="video-choice" hidden></div>
+
+          <div class="player-actions">
+            <a id="open-drive" class="secondary-btn disabled" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener">Open in Google Drive ↗</a>
+            <button id="complete-btn" class="complete-btn" type="button" disabled aria-pressed="false">✓ Mark complete</button>
+          </div>
+          <p class="hint" id="complete-hint"></p>
+          <p class="access-help" id="access-help">Video not loading? Sign in to the Google account that has access, or open the class in Google Drive.</p>
+
+          <div class="player-tip"><span aria-hidden="true">ⓘ</span><p>Use the lesson notes and practice tasks provided by your mentor. Trading involves risk; educational content is not financial advice.</p></div>
+        </div>
+      </aside>
+    </section>
+
+    <section class="resources" id="resources" aria-labelledby="resources-title">
+      <div>
+        <p class="eyebrow"><span aria-hidden="true"></span>STUDY SMARTER</p>
+        <h2 id="resources-title">Keep building your skill.</h2>
+        <p class="muted">Watch carefully, take notes, practise on a demo account, and review your decisions.</p>
+      </div>
+      <div class="resource-card"><span class="resource-icon" aria-hidden="true">01</span><div><b>Watch with focus</b><small>Pause and replay important concepts.</small></div></div>
+      <div class="resource-card"><span class="resource-icon" aria-hidden="true">02</span><div><b>Practise the lesson</b><small>Apply the concept in a demo environment.</small></div></div>
+      <div class="resource-card"><span class="resource-icon" aria-hidden="true">03</span><div><b>Review your work</b><small>Journal your setup and what you learned.</small></div></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span class="footer-brand">FX SYNDICATE</span>
+    <span>TRADE WITH KNOWLEDGE. GROW WITH DISCIPLINE.</span>
+    <span>© <span id="year"></span> FX Syndicate</span>
+  </footer>
+
+  <button id="back-to-top" class="back-to-top" type="button" aria-label="Back to top" hidden>↑</button>
+  <p id="live-status" class="visually-hidden" role="status" aria-live="polite"></p>
+
+  <script src="course-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
